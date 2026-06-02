@@ -7,12 +7,20 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		9A96FDF62FCF54B700178AC0 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A96FDF52FCF54B700178AC0 /* Card.swift */; };
+		9A96FDF82FCF54BA00178AC0 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A96FDF72FCF54BA00178AC0 /* GameViewModel.swift */; };
+		9A96FDFA2FCF54C300178AC0 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A96FDF92FCF54C300178AC0 /* GameView.swift */; };
+		9A96FDFC2FCF54CC00178AC0 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A96FDFB2FCF54CC00178AC0 /* CardView.swift */; };
 		9AA440AD2FCDDC450035B4C4 /* ICS3UCulminatingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA440AC2FCDDC450035B4C4 /* ICS3UCulminatingApp.swift */; };
 		9AA440AF2FCDDC460035B4C4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9AA440AE2FCDDC460035B4C4 /* Assets.xcassets */; };
 		9AA440BC2FCDDC460035B4C4 /* RELEASE.md in Resources */ = {isa = PBXBuildFile; fileRef = 9AA440BB2FCDDC460035B4C4 /* RELEASE.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		9A96FDF52FCF54B700178AC0 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		9A96FDF72FCF54BA00178AC0 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		9A96FDF92FCF54C300178AC0 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		9A96FDFB2FCF54CC00178AC0 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
 		9AA440A92FCDDC450035B4C4 /* ICS3UCulminating.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ICS3UCulminating.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9AA440AC2FCDDC450035B4C4 /* ICS3UCulminatingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ICS3UCulminatingApp.swift; sourceTree = "<group>"; };
 		9AA440AE2FCDDC460035B4C4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -62,6 +70,7 @@
 		9AA440B02FCDDC460035B4C4 /* Model */ = {
 			isa = PBXGroup;
 			children = (
+				9A96FDF52FCF54B700178AC0 /* Card.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -69,6 +78,7 @@
 		9AA440B32FCDDC460035B4C4 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
+				9A96FDF72FCF54BA00178AC0 /* GameViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -76,6 +86,8 @@
 		9AA440B62FCDDC460035B4C4 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				9A96FDF92FCF54C300178AC0 /* GameView.swift */,
+				9A96FDFB2FCF54CC00178AC0 /* CardView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -153,7 +165,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9A96FDF82FCF54BA00178AC0 /* GameViewModel.swift in Sources */,
 				9AA440AD2FCDDC450035B4C4 /* ICS3UCulminatingApp.swift in Sources */,
+				9A96FDFA2FCF54C300178AC0 /* GameView.swift in Sources */,
+				9A96FDF62FCF54B700178AC0 /* Card.swift in Sources */,
+				9A96FDFC2FCF54CC00178AC0 /* CardView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
