@@ -9,10 +9,6 @@
 /* Begin PBXBuildFile section */
 		9AA440AD2FCDDC450035B4C4 /* ICS3UCulminatingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA440AC2FCDDC450035B4C4 /* ICS3UCulminatingApp.swift */; };
 		9AA440AF2FCDDC460035B4C4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9AA440AE2FCDDC460035B4C4 /* Assets.xcassets */; };
-		9AA440B22FCDDC460035B4C4 /* House.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA440B12FCDDC460035B4C4 /* House.swift */; };
-		9AA440B52FCDDC460035B4C4 /* HouseListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA440B42FCDDC460035B4C4 /* HouseListViewModel.swift */; };
-		9AA440B82FCDDC460035B4C4 /* HousesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA440B72FCDDC460035B4C4 /* HousesListView.swift */; };
-		9AA440BA2FCDDC460035B4C4 /* HouseItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AA440B92FCDDC460035B4C4 /* HouseItemView.swift */; };
 		9AA440BC2FCDDC460035B4C4 /* RELEASE.md in Resources */ = {isa = PBXBuildFile; fileRef = 9AA440BB2FCDDC460035B4C4 /* RELEASE.md */; };
 /* End PBXBuildFile section */
 
@@ -20,10 +16,6 @@
 		9AA440A92FCDDC450035B4C4 /* ICS3UCulminating.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ICS3UCulminating.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9AA440AC2FCDDC450035B4C4 /* ICS3UCulminatingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ICS3UCulminatingApp.swift; sourceTree = "<group>"; };
 		9AA440AE2FCDDC460035B4C4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		9AA440B12FCDDC460035B4C4 /* House.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = House.swift; sourceTree = "<group>"; };
-		9AA440B42FCDDC460035B4C4 /* HouseListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseListViewModel.swift; sourceTree = "<group>"; };
-		9AA440B72FCDDC460035B4C4 /* HousesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HousesListView.swift; sourceTree = "<group>"; };
-		9AA440B92FCDDC460035B4C4 /* HouseItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseItemView.swift; sourceTree = "<group>"; };
 		9AA440BB2FCDDC460035B4C4 /* RELEASE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = RELEASE.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -70,7 +62,6 @@
 		9AA440B02FCDDC460035B4C4 /* Model */ = {
 			isa = PBXGroup;
 			children = (
-				9AA440B12FCDDC460035B4C4 /* House.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -78,7 +69,6 @@
 		9AA440B32FCDDC460035B4C4 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
-				9AA440B42FCDDC460035B4C4 /* HouseListViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -86,8 +76,6 @@
 		9AA440B62FCDDC460035B4C4 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				9AA440B72FCDDC460035B4C4 /* HousesListView.swift */,
-				9AA440B92FCDDC460035B4C4 /* HouseItemView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -165,10 +153,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9AA440BA2FCDDC460035B4C4 /* HouseItemView.swift in Sources */,
-				9AA440B22FCDDC460035B4C4 /* House.swift in Sources */,
-				9AA440B82FCDDC460035B4C4 /* HousesListView.swift in Sources */,
-				9AA440B52FCDDC460035B4C4 /* HouseListViewModel.swift in Sources */,
 				9AA440AD2FCDDC450035B4C4 /* ICS3UCulminatingApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
