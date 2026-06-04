@@ -19,8 +19,14 @@ class GameViewModel {
     // The card currently being shown on the screen
     var currentCard: Card?
     
+    // The card that was shown BEFORE the current one
+    var previousCard: Card?
+    
     // The player's score
     var score: Int = 0
+    
+    // A message to show the player the result of their last guess
+    var feedback: String = ""
     
     // MARK: - Computed properties
     
@@ -35,6 +41,7 @@ class GameViewModel {
         deck = exampleDeck //resets deck
         deck.shuffle() // shuffles deck
         score = 0 // resets score
+        feedback = "Guess higher or lower!" // Reset feedback message
     }
     
     func drawCard() {
@@ -52,34 +59,74 @@ class GameViewModel {
     // This function processes the player's guess
     func processGuess(guessWasHigher: Bool) {
         
-        // 1. Save the old card's value so we can compare it
-        // The ?? 0 is a safety gate in case currentCard is nil
-        let oldCardValue: Int = currentCard?.rankValue ?? 0
+        // 1. Save the old card as the "previous" card
+        previousCard = currentCard
         
-        // 2. Draw the new card from the deck
+        // 2. Save the old card's info so we can describe it in feedback
+        let oldCardName: String = previousCard?.rankName ?? "Unknown"
+        let oldCardValue: Int = previousCard?.rankValue ?? 0
+        
+        // 3. Draw the new card from the deck
         drawCard()
         
-        // 3. Get the new card's value
+        // 4. Get the new card's info
+        let newCardName: String = currentCard?.rankName ?? "Unknown"
+        let newCardSuit: String = currentCard?.suit ?? "Unknown"
         let newCardValue: Int = currentCard?.rankValue ?? 0
         
+        //        // 5. THE BIG LOGIC GATE
+        //        // Check if the guess was correct
+        //        if guessWasHigher == true && newCardValue > oldCardValue {
+        //
+        //            // Correct! It was higher.
+        //            score = score + 1
+        //            feedback = "Correct! The \(newCardName) of \(newCardSuit) is higher than the \(oldCardName)."
+        //
+        //        } else if guessWasHigher == false && newCardValue < oldCardValue {
+        //
+        //            // Correct! It was lower.
+        //            score = score + 1
+        //            feedback = "Correct! The \(newCardName) of \(newCardSuit) is lower than the \(oldCardName)."
+        //
+        //        } else if newCardValue == oldCardValue {
+        //
+        //            // It was a tie!
+        //            feedback = "It's a tie! Both were \(newCardName)s. No points."
+        //
+        //        } else {
+        //
+        //            // Wrong! Game Over.
+        //            score = 0
+        //            feedback = "Wrong! The \(newCardName) of \(newCardSuit) was not what you guessed."
+        //
+        //        }
+        //    }
+        //}
+        
         // 4. THE BIG LOGIC GATE
-        // Check if the guess was correct
         if guessWasHigher == true && newCardValue > oldCardValue {
-            
-            // Correct! It was higher.
+            // Correct Higher
             score = score + 1
+            feedback = "Correct! The \(newCardName) is higher than the \(oldCardName)."
             
         } else if guessWasHigher == false && newCardValue < oldCardValue {
-            
-            // Correct! It was lower.
+            // Correct Lower
             score = score + 1
+            feedback = "Correct! The \(newCardName) is lower than the \(oldCardName)."
+            
+        } else if newCardValue == oldCardValue {
+            // Tie
+            feedback = "It's a tie! Both were \(newCardName)s. No points."
+            
+        } else if guessWasHigher == true {
+            // WRONG - You guessed higher, but it was actually lower
+            score = 0
+            feedback = "Wrong! You guessed higher, but the \(newCardName) is actually lower."
             
         } else {
-            
-            // Wrong! Game Over.
-            // For now, we just reset the score.
+            // WRONG - You guessed lower, but it was actually higher
             score = 0
-            
+            feedback = "Wrong! You guess"
         }
     }
 }
