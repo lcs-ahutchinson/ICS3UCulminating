@@ -5,7 +5,7 @@
 //  Created by Gemini on 2026-06-01.
 //
 
-import Foundation
+import SwiftUI
 
 // MODEL
 struct Card: Identifiable {
@@ -23,6 +23,28 @@ struct Card: Identifiable {
     let rankValue: Int
     
     // MARK: - Computed properties
+    
+    // A gate that returns the correct emoji symbol for the suit
+    var suitSymbol: String {
+        if suit == "Spades" {
+            return "♠️"
+        } else if suit == "Hearts" {
+            return "❤️"
+        } else if suit == "Diamonds" {
+            return "♦️"
+        } else {
+            return "♣️"
+        }
+    }
+    
+    // A gate that returns the correct color for the suit
+    var suitColor: Color {
+        if suit == "Hearts" || suit == "Diamonds" {
+            return .red
+        } else {
+            return .black
+        }
+    }
     
     // MARK: - Functions
 }

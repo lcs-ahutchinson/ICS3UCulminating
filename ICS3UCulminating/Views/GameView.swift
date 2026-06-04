@@ -36,25 +36,26 @@ struct GameView: View {
                             .font(.caption)
                         Text(prev.rankName)
                             .font(.headline)
-                        Text(prev.suit)
-                            .font(.caption)
+                        Text(prev.suitSymbol)
+                            .font(.title)
+                            .foregroundColor(prev.suitColor)
                     }
                     .padding()
-                    .background(Color.red.opacity(0.05))
+                    .background(Color.gray.opacity(0.05))
                     .cornerRadius(10)
                 }
                 
                 if let card = viewModel.currentCard {
                     VStack {
                         Text(card.rankName)
-                            .font(.system(size: 60, weight: .bold))
-                        Text("of")
-                            .font(.title3)
-                        Text(card.suit)
-                            .font(.title)
+                            .font(.system(size: 40, weight: .bold))
+                        
+                        Text(card.suitSymbol)
+                            .font(.system(size: 100))
+                            .foregroundColor(card.suitColor)
                     }
                     .padding()
-                    .frame(minWidth: 150)
+                    .frame(minWidth: 150, minHeight: 200)
                     .background(Color.gray.opacity(0.1))
                     .cornerRadius(20)
                 } else {
@@ -65,7 +66,7 @@ struct GameView: View {
             Spacer()
             
             // Result Feedback
-            // We give this a fixed height so the buttons don't move when the text changes
+            // fixed height so the buttons don't move when the text changes
             VStack {
                 Text(viewModel.feedback)
                     .font(.headline)

@@ -71,62 +71,39 @@ class GameViewModel {
         
         // 4. Get the new card's info
         let newCardName: String = currentCard?.rankName ?? "Unknown"
-        let newCardSuit: String = currentCard?.suit ?? "Unknown"
         let newCardValue: Int = currentCard?.rankValue ?? 0
         
-        //        // 5. THE BIG LOGIC GATE
-        //        // Check if the guess was correct
-        //        if guessWasHigher == true && newCardValue > oldCardValue {
-        //
-        //            // Correct! It was higher.
-        //            score = score + 1
-        //            feedback = "Correct! The \(newCardName) of \(newCardSuit) is higher than the \(oldCardName)."
-        //
-        //        } else if guessWasHigher == false && newCardValue < oldCardValue {
-        //
-        //            // Correct! It was lower.
-        //            score = score + 1
-        //            feedback = "Correct! The \(newCardName) of \(newCardSuit) is lower than the \(oldCardName)."
-        //
-        //        } else if newCardValue == oldCardValue {
-        //
-        //            // It was a tie!
-        //            feedback = "It's a tie! Both were \(newCardName)s. No points."
-        //
-        //        } else {
-        //
-        //            // Wrong! Game Over.
-        //            score = 0
-        //            feedback = "Wrong! The \(newCardName) of \(newCardSuit) was not what you guessed."
-        //
-        //        }
-        //    }
-        //}
-        
-        // 4. THE BIG LOGIC GATE
+        // 5. THE BIG LOGIC GATE
+        // Check if the guess was correct
         if guessWasHigher == true && newCardValue > oldCardValue {
+            
             // Correct Higher
             score = score + 1
             feedback = "Correct! The \(newCardName) is higher than the \(oldCardName)."
             
         } else if guessWasHigher == false && newCardValue < oldCardValue {
+            
             // Correct Lower
             score = score + 1
             feedback = "Correct! The \(newCardName) is lower than the \(oldCardName)."
             
         } else if newCardValue == oldCardValue {
+            
             // Tie
             feedback = "It's a tie! Both were \(newCardName)s. No points."
             
         } else if guessWasHigher == true {
+            
             // WRONG - You guessed higher, but it was actually lower
             score = 0
-            feedback = "Wrong! You guessed higher, but the \(newCardName) is actually lower."
+            feedback = "Wrong! You guessed Higher, but the \(newCardName) is actually lower."
             
         } else {
+            
             // WRONG - You guessed lower, but it was actually higher
             score = 0
-            feedback = "Wrong! You guess"
+            feedback = "Wrong! You guessed Lower, but the \(newCardName) is actually higher."
+            
         }
     }
 }
